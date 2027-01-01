@@ -1,0 +1,13 @@
+{
+  "description": "A space data app that shows near-Earth asteroid close approaches and solar storm activity in plain language.",
+  "entry": "client/dist/index.html",
+  "name": "Asteroid & Solar Storm Watch",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "asteroid-solar-storm-watch",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}
