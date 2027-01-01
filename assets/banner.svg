@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Asteroid and Solar Storm Watch">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0b2440"/>
+      <stop offset="1" stop-color="#123a5c"/>
+    </linearGradient>
+    <radialGradient id="earth" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#9fdcff"/>
+      <stop offset="0.45" stop-color="#2f8fd0"/>
+      <stop offset="1" stop-color="#0b4f83"/>
+    </radialGradient>
+    <radialGradient id="sun" cx="0.4" cy="0.35" r="0.9">
+      <stop offset="0" stop-color="#fff3b0"/>
+      <stop offset="0.55" stop-color="#ffb703"/>
+      <stop offset="1" stop-color="#fb8500"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <g fill="#ffffff">
+    <circle cx="90" cy="55" r="2" opacity="0.8"/><circle cx="210" cy="120" r="1.6" opacity="0.6"/>
+    <circle cx="430" cy="45" r="2.2" opacity="0.9"/><circle cx="650" cy="90" r="1.5" opacity="0.55"/>
+    <circle cx="850" cy="50" r="2" opacity="0.75"/><circle cx="1080" cy="95" r="1.7" opacity="0.6"/>
+    <circle cx="1180" cy="45" r="2.3" opacity="0.9"/><circle cx="300" cy="300" r="1.6" opacity="0.5"/>
+    <circle cx="760" cy="315" r="1.8" opacity="0.55"/><circle cx="1010" cy="290" r="1.5" opacity="0.5"/>
+  </g>
+  <ellipse cx="1040" cy="180" rx="190" ry="105" fill="none" stroke="#7cc7ff" stroke-width="2" stroke-dasharray="7 9" opacity="0.75"/>
+  <circle cx="1040" cy="180" r="58" fill="url(#earth)"/>
+  <path d="M1005 145 q28 -18 48 4 q-18 18 -42 12 q-18 -5 -6 -16Z" fill="#57cc99" opacity="0.9"/>
+  <path d="M1030 205 q30 -8 45 12 q-16 20 -42 10 q-16 -8 -3 -22Z" fill="#57cc99" opacity="0.85"/>
+  <circle cx="1185" cy="105" r="17" fill="#cfd8dc"/>
+  <circle cx="1178" cy="99" r="4" fill="#90a4ae"/><circle cx="1192" cy="112" r="3" fill="#90a4ae"/>
+  <circle cx="885" cy="255" r="24" fill="url(#sun)"/>
+  <g stroke="#ffb703" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path d="M885 212 v-22"/><path d="M885 298 v22"/><path d="M842 255 h-22"/><path d="M928 255 h22"/>
+    <path d="M855 225 l-16 -16"/><path d="M915 285 l16 16"/><path d="M915 225 l16 -16"/><path d="M855 285 l-16 16"/>
+  </g>
+  <g fill="#b08968">
+    <circle cx="935" cy="92" r="13"/><circle cx="930" cy="88" r="3" fill="#7f5539"/><circle cx="942" cy="98" r="2.5" fill="#7f5539"/>
+  </g>
+  <text x="70" y="145" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Asteroid &amp; Solar</text>
+  <text x="70" y="210" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Storm Watch</text>
+  <text x="72" y="262" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#bfe3ff">NASA and NOAA space data, in plain language.</text>
+  <text x="72" y="300" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#8fb8d8">Is anything near Earth this week worth worrying about?</text>
+</svg>

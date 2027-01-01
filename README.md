@@ -1,4 +1,12 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Asteroid & Solar Storm Watch — NASA and NOAA space data, in plain language" width="100%">
+</p>
+
 # Asteroid & Solar Storm Watch
+
+![Status: prototype](https://img.shields.io/badge/status-prototype-blue)
+![Data: NASA + NOAA](https://img.shields.io/badge/data-NASA%20%2B%20NOAA-orange)
+![Built with React and TypeScript](https://img.shields.io/badge/built%20with-React%20%2B%20TypeScript-61dafb)
 
 Asteroid & Solar Storm Watch turns NASA and NOAA space data into a plain-language answer to one question: **is anything near Earth this week actually worth worrying about?**
 
@@ -34,11 +42,18 @@ Every number in the app traces to a named public source. See [DATA-PLAN.md](DATA
 
 This is a working prototype first built as a Muse space. The `@hatch/space-sdk` dependency in `package.json` points to a local Muse runtime package, so the app does not yet build standalone outside that environment. Porting it to a standalone web deployment is a planned next step.
 
-Next steps:
+## Roadmap
 
-1. Run user testing with non-experts and fix the biggest points of confusion.
-2. Record a short demo.
-3. Adapt the prototype to a future NASA Space Apps challenge, disclosing prior work as the rules require.
+- [x] Working prototype with daily NASA/NOAA data refresh
+- [x] Public GitHub repository
+- [ ] User testing with non-experts; fix the biggest points of confusion
+- [ ] Short demo video
+- [ ] Standalone web deployment
+- [ ] Adapt to a future NASA Space Apps challenge, disclosing prior work as the rules require
+
+## Contributing
+
+Feedback on clarity, data accuracy and accessibility is welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Disclaimer
 
