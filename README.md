@@ -7,6 +7,7 @@
 ![Status: prototype](https://img.shields.io/badge/status-prototype-blue)
 ![Data: NASA + NOAA](https://img.shields.io/badge/data-NASA%20%2B%20NOAA-orange)
 ![Built with React and TypeScript](https://img.shields.io/badge/built%20with-React%20%2B%20TypeScript-61dafb)
+![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)
 
 Asteroid & Solar Storm Watch turns NASA and NOAA space data into a plain-language answer to one question: **is anything near Earth this week actually worth worrying about?**
 
@@ -54,6 +55,10 @@ This is a working prototype first built as a Muse space. The `@hatch/space-sdk` 
 ## Contributing
 
 Feedback on clarity, data accuracy and accessibility is welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+Released under the [MIT Licence](LICENSE).
 
 ## Disclaimer
 
