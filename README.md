@@ -16,6 +16,7 @@ Built by Tarekul as a solo project, with the aim of developing it further for op
 ## What it does
 
 - Shows a plain-language Earth-status verdict.
+- **Headline Checker:** paste a scary asteroid or solar-storm headline (or an asteroid name) and get a calm, sourced verdict — what it is, how close and how big, what "potentially hazardous" actually means, and whether to worry.
 - Plots this week's asteroid close approaches against the Earth–Moon distance.
 - Lists asteroid distance, estimated size, speed and hazard flags, with search, filters, sorting and a watchlist.
 - Shows solar-storm activity: NOAA Kp index, flare class, NOAA alerts, NASA DONKI coronal mass ejections and recent geomagnetic storms.
@@ -47,6 +48,7 @@ This is a working prototype first built as a Muse space. The `@hatch/space-sdk` 
 
 - [x] Working prototype with daily NASA/NOAA data refresh
 - [x] Public GitHub repository
+- [x] Headline Checker for asteroid and solar-storm headlines
 - [ ] User testing with non-experts; fix the biggest points of confusion
 - [ ] Short demo video
 - [ ] Standalone web deployment
